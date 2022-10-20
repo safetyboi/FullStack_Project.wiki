@@ -5,7 +5,7 @@ FooBar Donuts Proposal (a clone of BlueStar Donuts)
 
 [Database Schema](https://github.com/safetyboi/FullStack_Project/wiki/Database-Schema)
 
-[Sample State]()
+[Sample State](https://github.com/safetyboi/FullStack_Project/wiki/Sample-State)
 
 [Frontend Routes and Components]()
 
