@@ -7,6 +7,6 @@ FooBar Donuts Proposal (a clone of BlueStar Donuts)
 
 [Sample State](https://github.com/safetyboi/FullStack_Project/wiki/Sample-State)
 
-[Frontend Routes and Components]()
+[Frontend Routes and Components](https://github.com/safetyboi/FullStack_Project/wiki/Frontend-Routes-&-Components)
 
 [Backend Routes]()
