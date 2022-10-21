@@ -1,9 +1,9 @@
-# Feature List:
+## Feature List:
 
-## Cart (CRUD)
+### Cart (CRUD)
 
-## Delivery/Pickup (CRUD?)
+### Delivery/Pickup (CRUD?)
 
-## Browse
+### Browse
 
-## Store Locator
+### Store Locator
