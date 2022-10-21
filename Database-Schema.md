@@ -4,25 +4,25 @@
 
 |  column name|  data type | details  |
 |---|---|---|
-| id  |  bigint |  unique, null:false | 
-|  username |  string |  unique, null:false | 
-|  email |  string |  unique, null: false | 
+| id |  bigint |  unique, not_null | 
+|  username |  string |  not_null | 
+|  email |  string |  not_null | 
 
 ## Donuts
 
 | column name |  data type |  details |
 |---|---|---|
-| id  |  bigint |  unique, null: false |
-| name  |  string |  null: false | 
-|  type |  string |  null: false |
-|   price   | bigint |  null: false |
+| id  |  bigint |  not_null |
+| name  |  string |  not_null| 
+|  type |  string |  not_null |
+|   price   | bigint |  not_null |
 
 ## (Joins) User's Donuts
 
 |  column name |  data type | details  | 
 |---|---|---|
-|  id |  bigint |  unique, null: false | 
-|  donut_id | bigint  |   unique, null: false |
-|  user_id |  bigint |   unique, null: false  |
+|  id |  bigint |  unique, not_null | 
+|  donut_id | bigint  |   unique, not_null |
+|  user_id |  bigint |   unique, not_null  |
 
 
