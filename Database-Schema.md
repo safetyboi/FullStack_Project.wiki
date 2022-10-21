@@ -1,6 +1,6 @@
 # Database Schema: 
 
-## <mark> Users </mark>
+## Users
 
 |  column name|  data type | details  |
 |---|---|---|
@@ -17,7 +17,7 @@
 |  type |  string |  null: false |
 |   price   | bigint |  null: false |
 
-## (Joins) Users' Donuts
+## (Joins) User's Donuts
 
 |  column name |  data type | details  | 
 |---|---|---|
