@@ -10,7 +10,7 @@
 
 ### Cart
 * Users can add items to their cart
-*Users can checkout 
+* Users can checkout 
 
 ### Pick-up
 * Users can schedule pick-up orders to different storefronts
