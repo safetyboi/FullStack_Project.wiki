@@ -1,4 +1,4 @@
-# Database Schema:
+<mark> # Database Schema: </mark>
 
 ## Users
 
