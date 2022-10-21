@@ -1,6 +1,6 @@
 Database Schema:
 
-Users
+#Users
 
 |  :id |  :username | :email  |  :password_digest |   |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@ Users
 |   |   |   |   |   |
 |   |   |   |   |   |
 
-Donuts
+#Donuts
 
 |  :id |  :name |  :type |   |   |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Donuts
 |   |   |   |   |   |
 |   |   |   |   |   |
 
-(Joins) Users' Donuts
+#(Joins) Users' Donuts
 
 |  :donut_id |  :user_id |   |   |   |
 |---|---|---|---|---|
