@@ -28,6 +28,9 @@
 |  donut_id | bigint  |   unique, not_null |
 |  user_id |  bigint |   unique, not_null  |
 
+* foreign_key: donut_id
+* foreign_key: user_id
+
 
 
 
