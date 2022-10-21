@@ -17,7 +17,7 @@
 |  type |  string |  not_null |
 |   price   | bigint |  not_null |
 
-## (Joins) User's Donuts
+## (Joins) User's Donuts (Cart items)
 
 |  column name |  data type | details  | 
 |---|---|---|
