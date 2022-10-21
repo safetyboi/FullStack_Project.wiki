@@ -7,6 +7,8 @@
 | id |  bigint |  unique, not_null | 
 |  username |  string |  not_null | 
 |  email |  string |  not_null | 
+| password_digest | string | not_null |
+| session_token | string | unique, not_null |
 
 ## Donuts
 
@@ -16,6 +18,7 @@
 | name  |  string |  not_null| 
 |  type |  string |  not_null |
 |   price   | bigint |  not_null |
+| description | text | not_null |
 
 ## (Joins) User's Donuts (Cart items)
 
@@ -24,5 +27,8 @@
 |  id |  bigint |  unique, not_null | 
 |  donut_id | bigint  |   unique, not_null |
 |  user_id |  bigint |   unique, not_null  |
+
+
+
 
 
