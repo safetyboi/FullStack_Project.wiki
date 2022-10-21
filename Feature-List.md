@@ -6,7 +6,7 @@
 
 ### Browse
 * Users can view products, and click on individual products for description
-*Users can sort products by type
+* Users can sort products by type
 
 ### Cart
 * Users can add items to their cart
