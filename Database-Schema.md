@@ -1,24 +1,24 @@
 Database Schema:
 
-###Users
+Users
 
-|   |   |   |   |   |
+|  :id |  :username | :email  |  :password_digest |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 
-###Donuts
+Donuts
 
-|   |   |   |   |   |
+|  :id |  :name |  :type |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 
-###(Joins) Users' Donuts
+(Joins) Users' Donuts
 
-|   |   |   |   |   |
+|  :donut_id |  :user_id |   |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
