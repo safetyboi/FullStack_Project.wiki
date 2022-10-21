@@ -12,7 +12,7 @@
 
 | column name |  data type |  details |
 |---|---|---|
-| id  |  bigint |  not_null |
+| id  |  bigint |  unique, not_null |
 | name  |  string |  not_null| 
 |  type |  string |  not_null |
 |   price   | bigint |  not_null |
