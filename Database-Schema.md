@@ -1,6 +1,6 @@
-<mark> # Database Schema: </mark>
+# Database Schema: 
 
-## Users
+## <mark> Users </mark>
 
 |  column name|  data type | details  |
 |---|---|---|
