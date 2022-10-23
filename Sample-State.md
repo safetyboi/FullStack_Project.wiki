@@ -5,7 +5,7 @@
       1: {
         id: 1,
         name: “blueberry-basil”,
-        type: "brioche-glazed",
+        type: "brioche",
 
       },
       2: {
@@ -17,13 +17,14 @@
       3: {
         id: 3,
         body: “passionfruit cake”,
-        type: "vegan"
+        type: "vegan",
       }
     },
     users: {
       11: {
         id: 11,
         username: “donut_lover”, 
+email: "DREAM@hotmail.com"
       },
       25: {
         id: 25,
