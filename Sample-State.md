@@ -6,18 +6,20 @@
         id: 1,
         name: “blueberry-basil”,
         type: "brioche",
-
+        price: 5.50
       },
       2: {
         id: 2,
         name: “chocolate bergamot”,
         type: "old-fashioned",
+        price: 6.00
 
       },
       3: {
         id: 3,
         body: “passionfruit cake”,
         type: "vegan",
+        price: 6.50
       }
     },
     users: {
