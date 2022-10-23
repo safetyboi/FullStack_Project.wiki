@@ -23,12 +23,13 @@
     users: {
       11: {
         id: 11,
-        username: “donut_lover”, 
-@nbsp email: "DREAM@hotmail.com"
+        username: “donut_lover”,
+        email: "DREAM@hotmail.com"
       },
       25: {
         id: 25,
         username: “offduty_cop”,
+        email: "crumbsinmycar@yahoo.com"
       }
     },
     usersDonuts: {
