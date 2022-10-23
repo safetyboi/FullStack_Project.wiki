@@ -1,1 +1,50 @@
-Sample State:
+```js
+{
+  entities: {
+    donuts: {
+      1: {
+        id: 1,
+        name: “blueberry-basil”,
+        type: "brioche-glazed",
+
+      },
+      2: {
+        id: 2,
+        name: “chocolate bergamot”,
+        type: "old-fashioned",
+
+      },
+      3: {
+        id: 3,
+        body: “passionfruit cake”,
+        type: "vegan"
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: “donut_lover”, 
+      },
+      25: {
+        id: 25,
+        username: “offduty_cop”,
+      }
+    },
+    usersDonuts: {
+        1: {
+           id: 1,
+           userId: 2,
+           donutId: 1
+        }
+    }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: [“Incorrect username/password combination”]
+  },
+  session: { currentUserId: 25 }
+}
+```
