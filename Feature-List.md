@@ -1,5 +1,7 @@
 ## Feature List:
 
+FooBar Donuts is a clone of Blue Star Donuts, an E-Commerce website that allows customers to order donuts online.
+
 ### Account Creation (2 Days)
 * Users can create an account, login to that account, and logout
 * Users can use the demo account to access the website's functionality without having to create an account
