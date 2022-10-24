@@ -1,6 +1,6 @@
 # Database Schema: 
 
-## ```js users```
+## ```users```
 
 |  column name|  data type | details  |
 |---|---|---|
@@ -10,7 +10,7 @@
 | password_digest | string | not_null |
 | session_token | string | unique, not_null |
 
-## ```js donuts```
+## ```donuts```
 
 | column name |  data type |  details |
 |---|---|---|
@@ -20,7 +20,7 @@
 |   price   | bigint |  not_null |
 | description | text | not_null |
 
-## (Joins) ```js users_donuts``` (Cart items)
+## (Joins) ```users_donuts``` (Cart items)
 
 |  column name |  data type | details  | 
 |---|---|---|
