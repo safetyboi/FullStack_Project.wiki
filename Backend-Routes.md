@@ -1,6 +1,6 @@
-#HTML
+# HTML
 
-#API Endpoints
+# API Endpoints
 
 ## users
 
