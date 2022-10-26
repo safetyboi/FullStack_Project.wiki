@@ -20,16 +20,16 @@
 |   ```price```   | bigint |  not_null |
 | ```description``` | text | not_null |
 
-## (Joins) ```users_donuts``` (Cart items)
+## ```cart_items```
 
 |  column name |  data type | details  | 
 |---|---|---|
 |  ```id``` |  bigint |  unique, not_null | 
 |  ```donut_id``` | bigint  |   unique, not_null |
-|  ```user_id``` |  bigint |   unique, not_null  |
+
 
 * foreign_key: ```donut_id```
-* foreign_key: ```user_id```
+
 
 
 
