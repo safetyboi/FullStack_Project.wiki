@@ -3,7 +3,7 @@
 
 ## API Endpoints
 
-## users
+## ```users```
 
 * ``` GET /api/users/:id``` -returns order history associated with wildcard
 * ``` POST /api/users``` -sign up
