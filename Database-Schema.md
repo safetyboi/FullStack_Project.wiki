@@ -21,6 +21,8 @@
 |   ```price```   | bigint |  not_null |
 | ```description``` | text | not_null |
 
+* index on ```type```
+
 ## ```cart_items```
 
 |  column name |  data type | details  | 
