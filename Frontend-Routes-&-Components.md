@@ -1,5 +1,8 @@
 * ```/```
-  **  ```Splash```
+  *  ```Splash```
 
 * ```/login```
-   ```SessionForm```
+  *  ```SessionForm```
+
+* ```/signup```
+  * ```SessionForm```
