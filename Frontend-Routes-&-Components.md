@@ -1,1 +1,2 @@
-Frontend Routes & Components:
+* ```/```
+   ```<li { list-style-type: your-choice}> Splash </li>```
