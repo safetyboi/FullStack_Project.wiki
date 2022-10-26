@@ -6,3 +6,9 @@
 
 * ```/signup```
   * ```SessionForm```
+
+* ```/users/:userId```
+  *  ```UserShow```
+
+* ```/donuts/:donutId```
+  *  ```DonutShow```
