@@ -10,6 +10,6 @@
 
 ## donuts
 
-``` GET /api/donuts``` -return all donuts
-``` GET /api/donuts/:id``` -return donut matching wildcard
+* ``` GET /api/donuts``` -return all donuts
+* ``` GET /api/donuts/:id``` -return donut matching wildcard
 
