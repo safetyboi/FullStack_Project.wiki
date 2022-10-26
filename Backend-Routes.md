@@ -1,3 +1,7 @@
+#HTML
+
+#API Endpoints
+
 ## users
 
 * ``` GET /api/users/:id``` -returns order history associated with wildcard
