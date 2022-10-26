@@ -10,9 +10,9 @@
 | ```password_digest``` | string | not_null |
 | ```session_token``` | string | unique, not_null |
 
-index on ```username, unique: true```
-index on ```email, unique: true```
-index on ```session_token, unique: true```
+* index on ```username, unique: true```
+* index on ```email, unique: true```
+* index on ```session_token, unique: true```
 
 ## ```donuts```
 
