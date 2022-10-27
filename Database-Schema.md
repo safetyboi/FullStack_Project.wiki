@@ -10,6 +10,7 @@
 | ```password_digest``` | string | not_null |
 | ```session_token``` | string | unique, not_null |
 
+* has_many ```cart_items```
 
 ## ```donuts```
 
