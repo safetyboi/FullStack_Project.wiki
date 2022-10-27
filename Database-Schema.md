@@ -10,7 +10,7 @@
 | ```password_digest``` | string | not_null |
 | ```session_token``` | string | unique, not_null |
 
-* has_many ```cart_items```
+* ```has_many cart_items```
 
 ## ```donuts```
 
@@ -32,7 +32,7 @@
 |  ```donut_id``` | bigint  |   unique, not_null |
 | ```quantity``` | bigint | not_null |
 
-
+* ```belongs_to user```
 * foreign_key: ```donut_id```
 * index on ```donut_id```
 
