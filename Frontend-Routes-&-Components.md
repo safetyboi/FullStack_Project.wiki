@@ -1,5 +1,7 @@
 * ```/```
   *  ```Splash```
+  * ```/cart_items```
+    * ```CartItems```
 
 
 * ```/login```
@@ -19,5 +21,4 @@
 * ```/donuts/:donutId```
   *  ```DonutShow```
 
-* ```/cart_items```
-  * ```CartItems```
+
