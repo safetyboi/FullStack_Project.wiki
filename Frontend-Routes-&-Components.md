@@ -1,7 +1,6 @@
 * ```/```
   *  ```Splash```
-  * ```/cart_items```
-    * ```CartItems```
+  * ```CartItems```
 
 
 * ```/login```
