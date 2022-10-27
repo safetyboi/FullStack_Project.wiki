@@ -20,4 +20,7 @@
 * ```/donuts/:donutId```
   *  ```DonutShow```
 
+* ```/checkout```
+   * ```CheckOut```
+
 
