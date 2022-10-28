@@ -5,7 +5,8 @@
 |  column name|  data type | details  |
 |---|---|---|
 | ```id``` |  bigint |  unique, not_null | 
-|  ```username``` |  string |  not_null | 
+|  ```first_name``` |  string |  not_null | 
+|  ```last_name``` |  string |  not_null | 
 |  ```email``` |  string |  not_null | 
 | ```password_digest``` | string | not_null |
 | ```session_token``` | string | unique, not_null |
